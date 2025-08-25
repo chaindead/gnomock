@@ -10,10 +10,10 @@ import (
 	"os"
 	"testing"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/gnomockd"
+	_ "github.com/chaindead/gnomock/preset/elastic"
 	"github.com/elastic/go-elasticsearch/v8"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/gnomockd"
-	_ "github.com/orlangure/gnomock/preset/elastic"
 	"github.com/stretchr/testify/require"
 )
 

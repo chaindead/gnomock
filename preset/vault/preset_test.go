@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/vault"
 	"github.com/hashicorp/vault/api"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/vault"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

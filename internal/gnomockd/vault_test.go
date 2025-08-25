@@ -9,9 +9,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/gnomockd"
-	_ "github.com/orlangure/gnomock/preset/vault"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/gnomockd"
+	_ "github.com/chaindead/gnomock/preset/vault"
 	"github.com/stretchr/testify/require"
 )
 

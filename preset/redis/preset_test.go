@@ -3,9 +3,9 @@ package redis_test
 import (
 	"testing"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/redis"
 	redisclient "github.com/go-redis/redis/v7"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/redis"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 )
 
 const (

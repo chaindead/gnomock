@@ -13,6 +13,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/chaindead/gnomock/internal/cleaner"
+	"github.com/chaindead/gnomock/internal/health"
 	cerrdefs "github.com/containerd/errdefs"
 	"github.com/docker/docker/api/types/container"
 	"github.com/docker/docker/api/types/filters"
@@ -20,8 +22,6 @@ import (
 	"github.com/docker/docker/api/types/mount"
 	"github.com/docker/docker/client"
 	"github.com/docker/go-connections/nat"
-	"github.com/orlangure/gnomock/internal/cleaner"
-	"github.com/orlangure/gnomock/internal/health"
 	"go.uber.org/zap"
 )
 

@@ -16,9 +16,9 @@ import (
 
 	"github.com/aws/aws-sdk-go-v2/config"
 	"github.com/aws/aws-sdk-go-v2/service/s3"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/gnomockd"
-	"github.com/orlangure/gnomock/preset/localstack"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/gnomockd"
+	"github.com/chaindead/gnomock/preset/localstack"
 	"github.com/stretchr/testify/require"
 )
 

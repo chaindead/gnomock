@@ -12,9 +12,9 @@ import (
 	"os"
 	"testing"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/gnomockd"
-	"github.com/orlangure/gnomock/preset/splunk"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/gnomockd"
+	"github.com/chaindead/gnomock/preset/splunk"
 	"github.com/stretchr/testify/require"
 )
 

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/cockroachdb"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/cockroachdb"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/goleak"
 )

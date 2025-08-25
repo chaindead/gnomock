@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/orlangure/gnomock"
+	"github.com/chaindead/gnomock"
 )
 
 func TestHealthCheckAddress(t *testing.T) {

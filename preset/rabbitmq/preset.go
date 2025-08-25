@@ -11,8 +11,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	amqp "github.com/rabbitmq/amqp091-go"
 )
 

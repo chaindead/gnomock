@@ -12,9 +12,9 @@ import (
 	"path"
 	"time"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	"github.com/elastic/go-elasticsearch/v8"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 const (

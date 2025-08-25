@@ -8,9 +8,9 @@ import (
 	"os"
 	"strings"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	_ "github.com/lib/pq" // postgres driver
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 const (

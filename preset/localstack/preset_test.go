@@ -14,8 +14,8 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/sns"
 	"github.com/aws/aws-sdk-go-v2/service/sqs"
 	"github.com/aws/aws-sdk-go-v2/service/sqs/types"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/localstack"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/localstack"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

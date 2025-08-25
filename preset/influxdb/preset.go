@@ -10,10 +10,10 @@ import (
 	"context"
 	"fmt"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	influxdb2 "github.com/influxdata/influxdb-client-go/v2"
 	"github.com/influxdata/influxdb-client-go/v2/domain"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 const (

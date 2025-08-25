@@ -11,8 +11,8 @@ import (
 
 	"github.com/aws/aws-sdk-go-v2/aws"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/localstack"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/localstack"
 	"github.com/stretchr/testify/require"
 )
 

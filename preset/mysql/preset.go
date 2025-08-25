@@ -17,9 +17,9 @@ import (
 	"os"
 	"sync"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	mysqldriver "github.com/go-sql-driver/mysql"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 const (

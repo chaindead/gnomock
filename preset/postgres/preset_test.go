@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/postgres"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/postgres"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

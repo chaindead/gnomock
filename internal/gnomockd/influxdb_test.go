@@ -11,11 +11,11 @@ import (
 	"os"
 	"testing"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/gnomockd"
+	_ "github.com/chaindead/gnomock/preset/influxdb"
 	influxdb2 "github.com/influxdata/influxdb-client-go/v2"
 	"github.com/influxdata/influxdb-client-go/v2/domain"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/gnomockd"
-	_ "github.com/orlangure/gnomock/preset/influxdb"
 	"github.com/stretchr/testify/require"
 )
 

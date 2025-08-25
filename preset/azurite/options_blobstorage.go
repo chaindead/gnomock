@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 
 	"github.com/Azure/azure-sdk-for-go/sdk/storage/azblob"
-	"github.com/orlangure/gnomock"
+	"github.com/chaindead/gnomock"
 )
 
 // WithBlobstorageFiles sets up Blobstorage service running in azurite with the contents of

@@ -1,4 +1,4 @@
-module github.com/orlangure/gnomock
+module github.com/chaindead/gnomock
 
 go 1.24.0
 

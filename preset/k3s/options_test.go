@@ -3,7 +3,7 @@ package k3s_test
 import (
 	"testing"
 
-	"github.com/orlangure/gnomock/preset/k3s"
+	"github.com/chaindead/gnomock/preset/k3s"
 	"github.com/stretchr/testify/assert"
 )
 

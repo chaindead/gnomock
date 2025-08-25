@@ -9,10 +9,10 @@ import (
 	"os"
 	"testing"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/gnomockd"
+	_ "github.com/chaindead/gnomock/preset/redis"
 	"github.com/go-redis/redis"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/gnomockd"
-	_ "github.com/orlangure/gnomock/preset/redis"
 	"github.com/stretchr/testify/require"
 )
 

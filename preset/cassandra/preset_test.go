@@ -3,9 +3,9 @@ package cassandra_test
 import (
 	"testing"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/cassandra"
 	"github.com/gocql/gocql"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/cassandra"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

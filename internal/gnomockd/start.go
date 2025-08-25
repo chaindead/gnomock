@@ -8,10 +8,10 @@ import (
 	"net/http"
 	"strings"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/errors"
+	"github.com/chaindead/gnomock/internal/registry"
 	"github.com/gorilla/mux"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/errors"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 func startHandler() http.HandlerFunc {

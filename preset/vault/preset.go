@@ -7,9 +7,9 @@ import (
 	"context"
 	"fmt"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	"github.com/hashicorp/vault/api"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 const (

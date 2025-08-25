@@ -10,9 +10,9 @@ import (
 	"context"
 	"fmt"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	"github.com/gocql/gocql"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 // By default, Cassandra containers will use these values.

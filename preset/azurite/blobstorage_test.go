@@ -8,8 +8,8 @@ import (
 
 	"github.com/Azure/azure-sdk-for-go/sdk/storage/azblob"
 	"github.com/Azure/azure-sdk-for-go/sdk/storage/azblob/container"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/azurite"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/azurite"
 	"github.com/stretchr/testify/require"
 )
 

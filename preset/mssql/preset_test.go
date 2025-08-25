@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/preset/mssql"
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/preset/mssql"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

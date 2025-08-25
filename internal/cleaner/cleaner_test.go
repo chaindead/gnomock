@@ -5,11 +5,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/cleaner"
+	"github.com/chaindead/gnomock/internal/health"
+	"github.com/chaindead/gnomock/internal/testutil"
 	"github.com/docker/docker/client"
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/cleaner"
-	"github.com/orlangure/gnomock/internal/health"
-	"github.com/orlangure/gnomock/internal/testutil"
 	"github.com/stretchr/testify/require"
 
 	"go.uber.org/goleak"

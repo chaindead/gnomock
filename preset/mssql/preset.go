@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/chaindead/gnomock"
+	"github.com/chaindead/gnomock/internal/registry"
 	_ "github.com/microsoft/go-mssqldb" // mssql driver
-	"github.com/orlangure/gnomock"
-	"github.com/orlangure/gnomock/internal/registry"
 )
 
 const (

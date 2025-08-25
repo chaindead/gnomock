@@ -6,8 +6,8 @@ import (
 	"log"
 	"net/http"
 
+	"github.com/chaindead/gnomock/internal/errors"
 	"github.com/gorilla/mux"
-	"github.com/orlangure/gnomock/internal/errors"
 )
 
 // Handler returns an HTTP handler ready to serve incoming connections.

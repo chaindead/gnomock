@@ -6,11 +6,11 @@ import (
 	"testing"
 
 	"github.com/Azure/azure-sdk-for-go/sdk/storage/azblob"
-	"github.com/orlangure/gnomock/preset/azurite"
+	"github.com/chaindead/gnomock/preset/azurite"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/goleak"
 
-	"github.com/orlangure/gnomock"
+	"github.com/chaindead/gnomock"
 )
 
 func TestMain(m *testing.M) {
